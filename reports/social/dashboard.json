@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:40:38Z",
+ "generated": "2026-11-30T02:46:14Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2127,9 +2127,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/companions/2026-11-30-protocol-short.thumb.jpg",
    "source": "instagram-queue/2026-11-30.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-11-30T13:46:12+11:00",
+   "url": "https://www.instagram.com/reel/DgWXOy4B_b9/",
    "held_reason": null,
    "interactions": null
   },
