@@ -41,6 +41,11 @@
    "date": "2026-11-30",
    "instagram": 46,
    "facebook": 9
+  },
+  {
+   "date": "2026-12-01",
+   "instagram": 46,
+   "linkedin": 22
   }
  ],
  "posts": [
@@ -52,7 +57,7 @@
    "id": "17877669657632937",
    "url": "https://www.instagram.com/p/DeLjX4fl3jr/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 3,
     "comments": 0
    },
@@ -70,7 +75,7 @@
    "id": "18127111133478045",
    "url": "https://www.instagram.com/p/DePtp26jJlT/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 4,
     "comments": 0
    },
@@ -105,7 +110,7 @@
    "id": "18027782447696772",
    "url": "https://www.instagram.com/p/Dec2rjAl3BR/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 3,
     "comments": 1
    },
@@ -134,7 +139,7 @@
    "topic": "Your brain's best guess 1: Reaching out means more than you think",
    "url": "https://www.facebook.com/reel/1086635857414591/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -154,7 +159,7 @@
    "id": "18114473528134653",
    "url": "https://www.instagram.com/reel/DenEO99DxuU/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 2,
     "comments": 0
    },
@@ -183,7 +188,7 @@
    "topic": "Meaning in your twenties (carousel)",
    "url": "https://www.facebook.com/122330765744026884/posts/122330928740026884",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -203,7 +208,7 @@
    "id": "18010775966986281",
    "url": "https://www.instagram.com/p/DewEV-nnTkG/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 2,
     "comments": 0
    },
@@ -220,7 +225,7 @@
    "topic": "ADHD: the full picture, overview",
    "url": "https://www.facebook.com/122330765744026884/posts/122331150290026884",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -240,7 +245,7 @@
    "id": "18234190576324219",
    "url": "https://www.instagram.com/p/Dez_RA5mGLC/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 3,
     "comments": 0
    },
@@ -257,7 +262,7 @@
    "topic": "Chronic stress and the brain (single)",
    "url": "https://www.facebook.com/122330765744026884/posts/122331293792026884",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -277,7 +282,7 @@
    "id": "18022732655866470",
    "url": "https://www.instagram.com/p/De2j71UF-c_/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 2,
     "comments": 0
    },
@@ -294,7 +299,7 @@
    "topic": "Your brain's best guess 2: Deep talk is less awkward than you expect",
    "url": "https://www.facebook.com/reel/1866153707704401/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -314,7 +319,7 @@
    "id": "18384803560230940",
    "url": "https://www.instagram.com/reel/De5IZqhCeJV/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
     "likes": 2,
     "comments": 0
    },
@@ -331,7 +336,13 @@
    "topic": "Meaning in your twenties (single)",
    "url": "https://www.facebook.com/122330765744026884/posts/122331882956026884",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -345,7 +356,12 @@
    "id": "18429889693147489",
    "url": "https://www.instagram.com/p/DfA3eJoFfUi/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
     "likes": 2,
     "comments": 0
    }
@@ -369,7 +385,13 @@
    "topic": "Cyclic sighing: animated explainer (Balban et al., 2023)",
    "url": "https://www.facebook.com/reel/1623843249469397/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -383,7 +405,12 @@
    "id": "18009359199002761",
    "url": "https://www.instagram.com/reel/DfDcspwiCOE/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
     "likes": 2,
     "comments": 0
    }
@@ -407,7 +434,13 @@
    "topic": "ADHD: the full picture, missed",
    "url": "https://www.facebook.com/reel/2485392125285904/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -421,7 +454,715 @@
    "id": "18100891169413462",
    "url": "https://www.instagram.com/reel/DfGBuqFAJjx/",
    "latest": {
-    "checked": "2026-11-01",
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-01",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 3: Strangers enjoy talking more than you predict",
+   "id": "4615639125387112",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-01",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 3: Strangers enjoy talking more than you predict",
+   "id": "18139616719651848",
+   "url": "https://www.instagram.com/reel/DfLKcY6DIkn/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-02",
+   "format": "reel",
+   "goal": null,
+   "topic": "ADHD: the full picture, ad (paid ad creative)",
+   "id": "2421647368574504",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-02",
+   "format": "reel",
+   "goal": null,
+   "topic": "ADHD: the full picture, ad (paid ad creative)",
+   "id": "18346438165251798",
+   "url": "https://www.instagram.com/reel/DfPA6xtFY6m/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-03",
+   "format": "carousel",
+   "goal": "save",
+   "topic": "Being less harsh (carousel)",
+   "id": "117619581441312_122332954220026884",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "format": "carousel",
+   "goal": "save",
+   "topic": "Being less harsh (carousel)",
+   "id": "18641614240024346",
+   "url": "https://www.instagram.com/p/DfQU0IHHwUb/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-04",
+   "format": "in practice summary",
+   "goal": null,
+   "topic": "In Practice issue 10: self-criticism and self-compassion",
+   "id": "urn:li:share:7523495599237795840",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 1
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 1
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-05",
+   "format": "companion reel",
+   "goal": "follow",
+   "topic": "Being less harsh (companion Reel, off grid)",
+   "id": "18032404829913993",
+   "url": "https://www.instagram.com/reel/DfVe_2OCGbH/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-05",
+   "format": "single finding",
+   "goal": null,
+   "topic": "Safety behaviours",
+   "id": "urn:li:share:7523857487708504064"
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-06",
+   "format": "reel",
+   "goal": "follow",
+   "topic": "ADHD: the full picture, mistaken",
+   "id": "1541291621085176",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-06",
+   "format": "reel",
+   "goal": "follow",
+   "topic": "ADHD: the full picture, mistaken",
+   "id": "18380705692240432",
+   "url": "https://www.instagram.com/reel/DfYDw7jGzfw/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 3,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-07",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Breath series 2: Coherence breathing (animated, promotes the app)",
+   "id": "1103876499225276",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-07",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Breath series 2: Coherence breathing (animated, promotes the app)",
+   "id": "17911711359580094",
+   "url": "https://www.instagram.com/reel/Dfaz-IKletr/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-08",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 4: People are happier to help than you think",
+   "id": "1840549263752507",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-08",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 4: People are happier to help than you think",
+   "id": "17896134270435083",
+   "url": "https://www.instagram.com/reel/Dfa1ehpD5PO/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-10",
+   "format": "long-form",
+   "goal": null,
+   "topic": "Self-criticism",
+   "id": "urn:li:share:7525669290084085760"
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-11",
+   "format": "single",
+   "goal": "share",
+   "topic": "Being less harsh (single)",
+   "id": "117619581441312_122334456044026884",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-11",
+   "format": "single",
+   "goal": "share",
+   "topic": "Being less harsh (single)",
+   "id": "18056901059809695",
+   "url": "https://www.instagram.com/p/DflKhHDlwWQ/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 1,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-12",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Breath series 3: Box breathing (animated, promotes the app)",
+   "id": "1603714590985888",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-12",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Breath series 3: Box breathing (animated, promotes the app)",
+   "id": "18206617132337942",
+   "url": "https://www.instagram.com/reel/Dfn39mgvYaa/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-12",
+   "format": "single finding",
+   "goal": null,
+   "topic": "How people see self-compassion",
+   "id": "urn:li:share:7526394005429862400"
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-13",
+   "format": "carousel",
+   "goal": "save",
+   "topic": "ADHD: the full picture, lookalikes",
+   "id": "117619581441312_122334764174026884",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-13",
+   "format": "carousel",
+   "goal": "save",
+   "topic": "ADHD: the full picture, lookalikes",
+   "id": "17977855107140431",
+   "url": "https://www.instagram.com/p/Dfqrf8ADYdx/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-15",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 5: Your compliment lands better than you expect",
+   "id": "1685877206384236",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-15",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 5: Your compliment lands better than you expect",
+   "id": "18086662796764546",
+   "url": "https://www.instagram.com/reel/DfqrqkZBmxv/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 1,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-16",
+   "format": "companion reel",
+   "goal": "follow",
+   "topic": "ADHD: the full picture, lookalikes (companion Reel, off grid)",
+   "id": "17911279404569903",
+   "url": "https://www.instagram.com/reel/DfzGO5mKqKG/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 1,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-17",
+   "format": "long-form",
+   "goal": null,
+   "topic": "Perimenopause and mental health",
+   "id": "urn:li:share:7528207256522436609"
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-19",
+   "format": "single finding",
+   "goal": null,
+   "topic": "Insomnia position statement",
+   "id": "urn:li:share:7528930819260833792"
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-20",
+   "format": "reel",
+   "goal": "follow",
+   "topic": "ADHD: the full picture, both",
+   "id": "29126192583699125",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-20",
+   "format": "reel",
+   "goal": "follow",
+   "topic": "ADHD: the full picture, both",
+   "id": "17982219657150744",
+   "url": "https://www.instagram.com/reel/Df8lurugVsy/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 2,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-24",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Breath series 4: Cyclic sighing (animated, guided, research)",
+   "id": "1708532280863199",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Breath series 4: Cyclic sighing (animated, guided, research)",
+   "id": "18147598963610667",
+   "url": "https://www.instagram.com/reel/DgGYD2PN11i/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 9,
+    "comments": 0
+   },
+   "day7": {
+    "checked": "2026-12-01",
+    "likes": 9,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-25",
+   "format": "single",
+   "goal": "share",
+   "topic": "Why kindness can feel threatening (single)",
+   "id": "117619581441312_122336553200026884",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "format": "single",
+   "goal": "share",
+   "topic": "Why kindness can feel threatening (single)",
+   "id": "17954622429343290",
+   "url": "https://www.instagram.com/p/DgJfHNAGdF7/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-11-26",
+   "format": "single finding",
+   "goal": null,
+   "topic": "Loneliness",
+   "id": "urn:li:share:7531467491273797632",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "format": "carousel",
+   "goal": "save",
+   "topic": "ADHD: the full picture, protocol",
+   "id": "117619581441312_122336928404026884",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-27",
+   "format": "carousel",
+   "goal": "save",
+   "topic": "ADHD: the full picture, protocol",
+   "id": "18122634914069456",
+   "url": "https://www.instagram.com/p/DgQqpwXjmsb/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-28",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Stress Tools 2: Switch-off ritual (detachment from work)",
+   "id": "4835604126691462",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-28",
+   "format": "reel",
+   "goal": "save",
+   "topic": "Stress Tools 2: Switch-off ritual (detachment from work)",
+   "id": "17994570713862537",
+   "url": "https://www.instagram.com/reel/DgQrFFHN7_Y/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 4,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "facebook",
+   "date": "2026-11-29",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 7: They probably like you more than you think",
+   "id": "1497224682503869",
+   "latest": {
+    "checked": "2026-12-01",
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-29",
+   "format": "reel",
+   "goal": "share",
+   "topic": "Your brain's best guess 7: They probably like you more than you think",
+   "id": "17980537058933701",
+   "url": "https://www.instagram.com/reel/DgTu5uWhyQ8/",
+   "latest": {
+    "checked": "2026-12-01",
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "date": "2026-11-30",
+   "format": "companion reel",
+   "goal": "follow",
+   "topic": "ADHD: the full picture, protocol (companion Reel, off grid)",
+   "id": "18188568661424021",
+   "url": "https://www.instagram.com/reel/DgWXOy4B_b9/",
+   "latest": {
+    "checked": "2026-12-01",
     "likes": 4,
     "comments": 0
    }
