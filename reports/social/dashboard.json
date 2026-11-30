@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:46:14Z",
+ "generated": "2026-11-30T21:23:49Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2194,7 +2194,7 @@
    "format": "in practice summary",
    "kind": "In practice summary",
    "slot": "morning",
-   "status": "approved",
+   "status": "failed",
    "posted_at": null,
    "url": null,
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-12/2026-12-01-in-practice-11.png",
