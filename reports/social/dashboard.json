@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:42:43Z",
+ "generated": "2026-11-30T21:45:30Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -50,6 +50,11 @@
    "date": "2026-11-30",
    "instagram": 46,
    "facebook": 9
+  },
+  {
+   "date": "2026-12-01",
+   "instagram": 46,
+   "linkedin": 22
   }
  ],
  "unavailable": [
@@ -112,7 +117,7 @@
    "held_reason": "Blog check could not be completed on 2026-10-14: fetching the blog_url failed (page-fetch permission request was not answered during the unattended run), so the blog could not be confirmed live. Not posted. Blog confirmed live on re-check the same morning; post then published.",
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "likes": 3,
      "comments": 1
     },
@@ -194,7 +199,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "likes": 2,
      "comments": 0
     },
@@ -232,7 +237,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -295,7 +300,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "likes": 2,
      "comments": 0
     },
@@ -333,7 +338,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -373,7 +378,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "likes": 3,
      "comments": 0
     },
@@ -411,7 +416,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -451,7 +456,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "likes": 2,
      "comments": 0
     },
@@ -489,7 +494,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -529,7 +534,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "likes": 2,
      "comments": 0
     },
@@ -567,7 +572,7 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -645,7 +650,12 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
      "likes": 2,
      "comments": 0
     },
@@ -678,7 +688,13 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -735,7 +751,12 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
      "likes": 2,
      "comments": 0
     },
@@ -768,7 +789,13 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -825,7 +852,12 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
      "likes": 4,
      "comments": 0
     },
@@ -858,7 +890,13 @@
    "held_reason": null,
    "interactions": {
     "latest": {
-     "checked": "2026-11-01",
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -890,7 +928,19 @@
    "posted_at": "2026-11-01T08:51:28+11:00",
    "url": "https://www.instagram.com/reel/DfLKcY6DIkn/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DfLKcY6DIkn/"
+   }
   },
   {
    "date": "2026-11-01",
@@ -916,7 +966,20 @@
    "posted_at": "2026-11-01T08:51:32+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-02",
@@ -942,7 +1005,19 @@
    "posted_at": "2026-11-02T20:45:26+11:00",
    "url": "https://www.instagram.com/reel/DfPA6xtFY6m/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DfPA6xtFY6m/"
+   }
   },
   {
    "date": "2026-11-02",
@@ -968,7 +1043,20 @@
    "posted_at": "2026-11-02T20:45:30+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-03",
@@ -994,7 +1082,19 @@
    "posted_at": "2026-11-03T08:57:50+11:00",
    "url": "https://www.instagram.com/p/DfQU0IHHwUb/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/p/DfQU0IHHwUb/"
+   }
   },
   {
    "date": "2026-11-03",
@@ -1020,7 +1120,20 @@
    "posted_at": "2026-11-03T08:58:12+11:00",
    "url": "https://www.facebook.com/117619581441312_122332954220026884",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "platform": "linkedin",
@@ -1072,7 +1185,18 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-02-in-practice-10.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-04.json",
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 1
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 1
+    }
+   }
   },
   {
    "date": "2026-11-05",
@@ -1098,7 +1222,19 @@
    "posted_at": "2026-11-05T09:03:28+11:00",
    "url": "https://www.instagram.com/reel/DfVe_2OCGbH/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DfVe_2OCGbH/"
+   }
   },
   {
    "platform": "linkedin",
@@ -1115,7 +1251,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-05-safety-behaviours.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-05.json",
-   "interactions": null
+   "interactions": {}
   },
   {
    "date": "2026-11-06",
@@ -1141,7 +1277,19 @@
    "posted_at": "2026-11-06T09:03:17+11:00",
    "url": "https://www.instagram.com/reel/DfYDw7jGzfw/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 3,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 3,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DfYDw7jGzfw/"
+   }
   },
   {
    "date": "2026-11-06",
@@ -1167,7 +1315,20 @@
    "posted_at": "2026-11-06T09:03:22+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-07",
@@ -1193,7 +1354,19 @@
    "posted_at": "2026-11-07T10:43:10+11:00",
    "url": "https://www.instagram.com/reel/Dfaz-IKletr/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/Dfaz-IKletr/"
+   }
   },
   {
    "date": "2026-11-07",
@@ -1219,7 +1392,20 @@
    "posted_at": "2026-11-07T10:43:15+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-08",
@@ -1245,7 +1431,19 @@
    "posted_at": "2026-11-07T10:56:04+11:00",
    "url": "https://www.instagram.com/reel/Dfa1ehpD5PO/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/Dfa1ehpD5PO/"
+   }
   },
   {
    "date": "2026-11-08",
@@ -1271,7 +1469,20 @@
    "posted_at": "2026-11-07T10:56:08+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "platform": "linkedin",
@@ -1288,7 +1499,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-10-self-criticism.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-10.json",
-   "interactions": null
+   "interactions": {}
   },
   {
    "date": "2026-11-11",
@@ -1314,7 +1525,19 @@
    "posted_at": "2026-11-11T11:11:54+11:00",
    "url": "https://www.instagram.com/p/DflKhHDlwWQ/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 1,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 1,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/p/DflKhHDlwWQ/"
+   }
   },
   {
    "date": "2026-11-11",
@@ -1340,7 +1563,20 @@
    "posted_at": "2026-11-11T11:11:59+11:00",
    "url": "https://www.facebook.com/117619581441312_122334456044026884",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-12",
@@ -1366,7 +1602,19 @@
    "posted_at": "2026-11-12T12:28:57+11:00",
    "url": "https://www.instagram.com/reel/Dfn39mgvYaa/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/Dfn39mgvYaa/"
+   }
   },
   {
    "date": "2026-11-12",
@@ -1392,7 +1640,20 @@
    "posted_at": "2026-11-12T12:29:02+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "platform": "linkedin",
@@ -1409,7 +1670,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-12-self-compassion-views.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-12.json",
-   "interactions": null
+   "interactions": {}
   },
   {
    "date": "2026-11-13",
@@ -1435,7 +1696,19 @@
    "posted_at": "2026-11-13T14:36:19+11:00",
    "url": "https://www.instagram.com/p/Dfqrf8ADYdx/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/p/Dfqrf8ADYdx/"
+   }
   },
   {
    "date": "2026-11-13",
@@ -1461,7 +1734,20 @@
    "posted_at": "2026-11-13T14:36:37+11:00",
    "url": "https://www.facebook.com/117619581441312_122334764174026884",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-15",
@@ -1487,7 +1773,19 @@
    "posted_at": "2026-11-13T14:38:13+11:00",
    "url": "https://www.instagram.com/reel/DfqrqkZBmxv/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 1,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 1,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DfqrqkZBmxv/"
+   }
   },
   {
    "date": "2026-11-15",
@@ -1513,7 +1811,20 @@
    "posted_at": "2026-11-13T14:38:18+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-16",
@@ -1539,7 +1850,19 @@
    "posted_at": "2026-11-16T21:04:14+11:00",
    "url": "https://www.instagram.com/reel/DfzGO5mKqKG/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 1,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 1,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DfzGO5mKqKG/"
+   }
   },
   {
    "date": "2026-11-17",
@@ -1608,7 +1931,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-17-perimenopause.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-17.json",
-   "interactions": null
+   "interactions": {}
   },
   {
    "date": "2026-11-19",
@@ -1651,7 +1974,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-19-insomnia.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-19.json",
-   "interactions": null
+   "interactions": {}
   },
   {
    "date": "2026-11-20",
@@ -1677,7 +2000,19 @@
    "posted_at": "2026-11-20T13:32:41+11:00",
    "url": "https://www.instagram.com/reel/Df8lurugVsy/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 2,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/Df8lurugVsy/"
+   }
   },
   {
    "date": "2026-11-20",
@@ -1703,7 +2038,20 @@
    "posted_at": "2026-11-20T13:32:47+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-21",
@@ -1833,7 +2181,19 @@
    "posted_at": "2026-11-24T08:45:52+11:00",
    "url": "https://www.instagram.com/reel/DgGYD2PN11i/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 9,
+     "comments": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "likes": 9,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DgGYD2PN11i/"
+   }
   },
   {
    "date": "2026-11-24",
@@ -1859,7 +2219,20 @@
    "posted_at": "2026-11-24T08:45:59+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "day7": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-25",
@@ -1885,7 +2258,14 @@
    "posted_at": "2026-11-25T13:44:35+11:00",
    "url": "https://www.instagram.com/p/DgJfHNAGdF7/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 3,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/p/DgJfHNAGdF7/"
+   }
   },
   {
    "date": "2026-11-25",
@@ -1911,7 +2291,14 @@
    "posted_at": "2026-11-25T13:44:40+11:00",
    "url": "https://www.facebook.com/117619581441312_122336553200026884",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "platform": "gbp",
@@ -1949,7 +2336,13 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-11/2026-11-26-loneliness.png",
    "held_reason": null,
    "source": "linkedin-queue/2026-11-26.json",
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 0
+    }
+   }
   },
   {
    "date": "2026-11-27",
@@ -1975,7 +2368,14 @@
    "posted_at": "2026-11-28T08:40:00+11:00",
    "url": "https://www.instagram.com/p/DgQqpwXjmsb/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 0,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/p/DgQqpwXjmsb/"
+   }
   },
   {
    "date": "2026-11-27",
@@ -2001,7 +2401,14 @@
    "posted_at": "2026-11-28T08:35:33+11:00",
    "url": "https://www.facebook.com/117619581441312_122336928404026884",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-28",
@@ -2027,7 +2434,14 @@
    "posted_at": "2026-11-28T08:44:32+11:00",
    "url": "https://www.instagram.com/reel/DgQrFFHN7_Y/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DgQrFFHN7_Y/"
+   }
   },
   {
    "date": "2026-11-28",
@@ -2053,7 +2467,14 @@
    "posted_at": "2026-11-28T08:44:42+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-29",
@@ -2079,7 +2500,14 @@
    "posted_at": "2026-11-29T13:15:20+11:00",
    "url": "https://www.instagram.com/reel/DgTu5uWhyQ8/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 3,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DgTu5uWhyQ8/"
+   }
   },
   {
    "date": "2026-11-29",
@@ -2105,7 +2533,14 @@
    "posted_at": "2026-11-29T13:15:24+11:00",
    "url": null,
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "date": "2026-11-30",
@@ -2131,7 +2566,14 @@
    "posted_at": "2026-11-30T13:46:12+11:00",
    "url": "https://www.instagram.com/reel/DgWXOy4B_b9/",
    "held_reason": null,
-   "interactions": null
+   "interactions": {
+    "latest": {
+     "checked": "2026-12-01",
+     "likes": 4,
+     "comments": 0
+    },
+    "url": "https://www.instagram.com/reel/DgWXOy4B_b9/"
+   }
   },
   {
    "date": "2026-12-01",
