@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:47:46Z",
+ "generated": "2026-12-01T01:04:00Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3366,7 +3366,7 @@
    "series": null,
    "cover": "illustration",
    "voice": null,
-   "music": "newyear-piano",
+   "music": "newyear-swing",
    "slot": "morning",
    "companion_of": null,
    "experiment": null,
@@ -3392,7 +3392,7 @@
    "series": null,
    "cover": "illustration",
    "voice": null,
-   "music": "newyear-piano",
+   "music": "newyear-swing",
    "slot": "morning",
    "companion_of": null,
    "experiment": null,
