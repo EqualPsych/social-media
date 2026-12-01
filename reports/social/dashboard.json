@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:04:00Z",
+ "generated": "2026-12-01T01:06:30Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3376,7 +3376,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-28-one-breath-out-one-breath-in.thumb.jpg",
    "source": "instagram-queue/2026-12-28.json",
    "platform": "instagram",
-   "status": "pending_review",
+   "status": "approved",
    "posted_at": null,
    "url": null,
    "held_reason": null,
@@ -3402,7 +3402,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-28-one-breath-out-one-breath-in.thumb.jpg",
    "source": "instagram-queue/2026-12-28.json",
    "platform": "facebook",
-   "status": "pending_review",
+   "status": "approved",
    "posted_at": null,
    "url": null,
    "held_reason": null,
