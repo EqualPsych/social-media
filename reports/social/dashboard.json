@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:06:30Z",
+ "generated": "2026-12-01T01:10:41Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3220,7 +3220,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-20-where-the-breath-fits.thumb.jpg",
    "source": "instagram-queue/2026-12-20.json",
    "platform": "instagram",
-   "status": "pending_review",
+   "status": "approved",
    "posted_at": null,
    "url": null,
    "held_reason": null,
@@ -3246,7 +3246,7 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-20-where-the-breath-fits.thumb.jpg",
    "source": "instagram-queue/2026-12-20.json",
    "platform": "facebook",
-   "status": "pending_review",
+   "status": "approved",
    "posted_at": null,
    "url": null,
    "held_reason": null,
