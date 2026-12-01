@@ -1,18 +1,15 @@
 {
-  "date": "2026-12-20",
-  "platform": "instagram",
-  "account": "@equal_psychology",
-  "status": "approved",
-  "format": "single",
-  "goal": "share",
-  "topic": "Making room for grief at Christmas (single)",
-  "blog_url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
-  "media": [
-    "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-20-making-room-for-grief-single/post.png"
-  ],
-  "caption": "Grief at Christmas is part of still loving someone.\n\nIt does not need a solution. It needs a little room at the table.\n\nNew blog up now. Link in bio.\n\nThis content is for general informational purposes and does not constitute psychological advice. Grief can be very personal. If you are experiencing significant distress, please speak with a registered health professional, or call Lifeline on 13 11 14.\n\n#equalpsychology #psychologymelbourne #griefatchristmas #griefsupport #grief",
-  "cover": "split",
-  "redesigned": [
-    "2026-10-22: rebuilt to the 3 Nov / 11 Nov standard (pill, larger type, centred, yellow call-out) and the colour rotation; wording unchanged."
-  ]
+ "date": "2026-12-20",
+ "platform": "instagram",
+ "account": "@equal_psychology",
+ "status": "pending_review",
+ "format": "reel",
+ "cover": "illustration",
+ "goal": "share",
+ "topic": "Where the breath fits (holiday Reel with Tyson)",
+ "video": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-20-where-the-breath-fits.mp4",
+ "voice": null,
+ "music": "holiday-keys",
+ "music_note": "Score composed in code for this Reel (electric piano, celesta, timer bell, cicadas); not one of the beds in audio/beds.json",
+ "caption": "You don't need ten quiet minutes this Christmas. One breath fits between the timers.\n\nBreathe in through your nose, take a small second sip of air on top, then let it out slowly, longer than the in. Try it while the tongs go missing, the pav starts to lean, or the question you knew was coming lands. And save one for the good bits too.\n\nSpotted who had the tongs the whole time? That's Tyson, the pug who keeps us company at the practice.\n\nHappy holidays from Matt, Natalia and Tyson at Equal Psychology.\n\nThis content is for general informational purposes and does not constitute psychological advice. If you are experiencing significant distress, please speak with a registered health professional or call Lifeline on 13 11 14.\n\n#equalpsychology #christmasstress #breathingexercise #melbournepsychologist #mentalhealth"
 }
