@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:14:06Z",
+ "generated": "2026-12-02T08:10:26Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2628,23 +2628,6 @@
    "interactions": null
   },
   {
-   "platform": "linkedin",
-   "date": "2026-12-01",
-   "weekday": "Tuesday",
-   "topic": "In Practice issue 11: grief and the festive season",
-   "hook": "In Practice, issue 11, is now live: grief and the festive season.",
-   "format": "in practice summary",
-   "kind": "In practice summary",
-   "slot": "morning",
-   "status": "failed",
-   "posted_at": null,
-   "url": null,
-   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-12/2026-12-01-in-practice-11.png",
-   "held_reason": null,
-   "source": "linkedin-queue/2026-12-01.json",
-   "interactions": null
-  },
-  {
    "date": "2026-12-02",
    "weekday": "Wednesday",
    "topic": "Worth sending 02: Not every message needs an answer tonight (lock-screen Reel, music only, quote series experiment)",
@@ -2694,6 +2677,23 @@
    "posted_at": "2026-12-02T17:14:04+11:00",
    "url": null,
    "held_reason": null,
+   "interactions": null
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-12-02",
+   "weekday": "Wednesday",
+   "topic": "In Practice issue 11: grief and the festive season",
+   "hook": "In Practice, issue 11, is now live: grief and the festive season.",
+   "format": "in practice summary",
+   "kind": "In practice summary",
+   "slot": "morning",
+   "status": "failed",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-12/2026-12-01-in-practice-11.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2026-12-02.json",
    "interactions": null
   },
   {
