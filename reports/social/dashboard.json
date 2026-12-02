@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:12:18Z",
+ "generated": "2026-12-02T06:14:06Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2664,9 +2664,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-02-worth-sending-not-tonight.thumb.jpg",
    "source": "instagram-queue/2026-12-02.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-02T17:14:00+11:00",
+   "url": "https://www.instagram.com/reel/Dgb4mK7hcHv/",
    "held_reason": null,
    "interactions": null
   },
@@ -2690,8 +2690,8 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-02-worth-sending-not-tonight.thumb.jpg",
    "source": "instagram-queue/2026-12-02.json",
    "platform": "facebook",
-   "status": "approved",
-   "posted_at": null,
+   "status": "posted",
+   "posted_at": "2026-12-02T17:14:04+11:00",
    "url": null,
    "held_reason": null,
    "interactions": null
