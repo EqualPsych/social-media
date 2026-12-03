@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:10:26Z",
+ "generated": "2026-12-03T10:45:08Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2716,9 +2716,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-03-worth-sending-off-means-off/post.png",
    "source": "instagram-queue/2026-12-03.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-03T21:45:00+11:00",
+   "url": "https://www.instagram.com/p/Dge8dsDjgaU/",
    "held_reason": null,
    "interactions": null
   },
@@ -2742,9 +2742,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-03-worth-sending-off-means-off/post.png",
    "source": "instagram-queue/2026-12-03.json",
    "platform": "facebook",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-03T21:45:06+11:00",
+   "url": "https://www.facebook.com/117619581441312_122337670478026884",
    "held_reason": null,
    "interactions": null
   },
