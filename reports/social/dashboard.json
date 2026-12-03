@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:45:08Z",
+ "generated": "2026-12-03T21:01:46Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2768,9 +2768,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-04-worth-sending-logging-off.thumb.jpg",
    "source": "instagram-queue/2026-12-04.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-04T08:01:38+11:00",
+   "url": "https://www.instagram.com/reel/DggC-XlTBJT/",
    "held_reason": null,
    "interactions": null
   },
@@ -2794,8 +2794,8 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-04-worth-sending-logging-off.thumb.jpg",
    "source": "instagram-queue/2026-12-04.json",
    "platform": "facebook",
-   "status": "approved",
-   "posted_at": null,
+   "status": "posted",
+   "posted_at": "2026-12-04T08:01:44+11:00",
    "url": null,
    "held_reason": null,
    "interactions": null
