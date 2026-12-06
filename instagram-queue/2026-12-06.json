@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "platform": "instagram",
   "account": "@equal_psychology",
-  "status": "approved",
+  "status": "posted",
   "format": "reel",
   "goal": "share",
   "topic": "Your brain's best guess 8: Vulnerability looks different from the outside",
@@ -13,5 +13,14 @@
   "voice": "annalise",
   "music": "ambient",
   "experiment": "video-background",
-  "experiment_note": "A/B: AI video background (ElevenLabs, Veo 3.1 Lite) vs still-frame Reels in the same series (Nov average)."
+  "experiment_note": "A/B: AI video background (ElevenLabs, Veo 3.1 Lite) vs still-frame Reels in the same series (Nov average).",
+  "posted_at": "2026-12-06T13:26:30+11:00",
+  "posted_url": "https://www.instagram.com/reel/DglxvwUIBxh/",
+  "posted_via": "meta",
+  "facebook": {
+    "status": "posted",
+    "posted_at": "2026-12-06T13:26:36+11:00",
+    "id_or_url": "2717643695335587",
+    "via": "meta"
+  }
 }
