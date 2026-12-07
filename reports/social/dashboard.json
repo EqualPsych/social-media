@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:28:27Z",
+ "generated": "2026-12-07T21:28:21Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2970,12 +2970,12 @@
    "format": "Google post",
    "kind": "Google post",
    "slot": "morning",
-   "status": "approved",
+   "status": "held",
    "locations": {},
    "url": "https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief",
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/gbp/2026-12/2026-12-08-grief-at-christmas.png",
    "blog_url": "https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief",
-   "held_reason": null,
+   "held_reason": "2026-12-08T08:28:00+11:00: blog check could not be completed. Fetching https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief failed (the web-fetch permission request timed out in the unattended run, and direct access was blocked by the network proxy), so the blog could not be confirmed live. Not posted to either location.",
    "source": "gbp-queue/2026-12-08.json",
    "interactions": null
   },
