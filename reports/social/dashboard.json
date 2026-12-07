@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:26:39Z",
+ "generated": "2026-12-07T02:28:27Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -55,6 +55,11 @@
    "date": "2026-12-01",
    "instagram": 46,
    "linkedin": 22
+  },
+  {
+   "date": "2026-12-07",
+   "instagram": 47,
+   "facebook": 9
   }
  ],
  "unavailable": [
