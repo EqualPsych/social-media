@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:28:21Z",
+ "generated": "2026-12-07T22:11:25Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2929,9 +2929,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-08-grief-at-christmas-carousel/slide-1.png",
    "source": "instagram-queue/2026-12-08.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-08T09:11:04+11:00",
+   "url": "https://www.instagram.com/p/DgqeJx4odcO/",
    "held_reason": null,
    "interactions": null
   },
@@ -2955,9 +2955,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-08-grief-at-christmas-carousel/slide-1.png",
    "source": "instagram-queue/2026-12-08.json",
    "platform": "facebook",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-08T09:11:22+11:00",
+   "url": "https://www.facebook.com/117619581441312_122338282484026884",
    "held_reason": null,
    "interactions": null
   },
