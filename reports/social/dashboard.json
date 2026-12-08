@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:07:43Z",
+ "generated": "2026-12-08T04:12:43Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2685,23 +2685,6 @@
    "interactions": null
   },
   {
-   "platform": "linkedin",
-   "date": "2026-12-02",
-   "weekday": "Wednesday",
-   "topic": "In Practice issue 11: grief and the festive season",
-   "hook": "In Practice, issue 11, is now live: grief and the festive season.",
-   "format": "in practice summary",
-   "kind": "In practice summary",
-   "slot": "morning",
-   "status": "failed",
-   "posted_at": null,
-   "url": null,
-   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-12/2026-12-01-in-practice-11.png",
-   "held_reason": null,
-   "source": "linkedin-queue/2026-12-02.json",
-   "interactions": null
-  },
-  {
    "date": "2026-12-03",
    "weekday": "Thursday",
    "topic": "Worth sending 03: Off means off (light-switch single, quote series experiment)",
@@ -3003,6 +2986,23 @@
    "posted_at": null,
    "url": null,
    "held_reason": null,
+   "interactions": null
+  },
+  {
+   "platform": "linkedin",
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "topic": "In Practice issue 11: grief and the festive season",
+   "hook": "In Practice, issue 11, is now live: grief and the festive season.",
+   "format": "in practice summary",
+   "kind": "In practice summary",
+   "slot": "morning",
+   "status": "approved",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2026-12/2026-12-01-in-practice-11.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2026-12-10.json",
    "interactions": null
   },
   {
