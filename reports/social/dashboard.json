@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:11:25Z",
+ "generated": "2026-12-08T03:49:53Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -4228,6 +4228,23 @@
    "interactions": null
   },
   {
+   "platform": "linkedin",
+   "date": "2027-01-27",
+   "weekday": "Wednesday",
+   "topic": "CALM: the first line of a call",
+   "hook": "\"Hi, I need to see Dr Patel today. It's kind of urgent.\"",
+   "format": "single finding",
+   "kind": "Single finding",
+   "slot": "morning",
+   "status": "pending_review",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-01/2027-01-27-calm-first-line.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2027-01-27.json",
+   "interactions": null
+  },
+  {
    "date": "2027-01-29",
    "weekday": "Friday",
    "topic": "Companion Reel: the drive home (27 Jan carousel)",
@@ -4251,6 +4268,23 @@
    "posted_at": null,
    "url": null,
    "held_reason": null,
+   "interactions": null
+  },
+  {
+   "platform": "linkedin",
+   "date": "2027-01-29",
+   "weekday": "Friday",
+   "topic": "CALM: connect and acknowledge",
+   "hook": "A caller has just said something heavy. There's a silence on the line, and the receptionist has to fill it.",
+   "format": "single finding",
+   "kind": "Single finding",
+   "slot": "morning",
+   "status": "pending_review",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-01/2027-01-29-calm-first-sentence.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2027-01-29.json",
    "interactions": null
   },
   {
@@ -4367,6 +4401,23 @@
    "interactions": null
   },
   {
+   "platform": "linkedin",
+   "date": "2027-02-03",
+   "weekday": "Wednesday",
+   "topic": "CALM: asking directly",
+   "hook": "The question reception staff most dread is the one CALM asks them to say word for word:",
+   "format": "single finding",
+   "kind": "Single finding",
+   "slot": "morning",
+   "status": "pending_review",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-02/2027-02-03-calm-the-question.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2027-02-03.json",
+   "interactions": null
+  },
+  {
    "date": "2027-02-04",
    "weekday": "Thursday",
    "topic": "Sleep is built, not owed (companion Reel, off grid)",
@@ -4407,6 +4458,23 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-02/2027-02-04-sleep-built.png",
    "held_reason": null,
    "source": "linkedin-queue/2027-02-04.json",
+   "interactions": null
+  },
+  {
+   "platform": "linkedin",
+   "date": "2027-02-05",
+   "weekday": "Friday",
+   "topic": "CALM: calls from family",
+   "hook": "\"Hi, my name's Hana. Sorry, I don't even know if I'm calling the right place. It's about my brother, Danny.\"",
+   "format": "single finding",
+   "kind": "Single finding",
+   "slot": "morning",
+   "status": "pending_review",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-02/2027-02-05-calm-someone-else.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2027-02-05.json",
    "interactions": null
   },
   {
@@ -4476,6 +4544,40 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-02/2027-02-09-sleep-regularity.png",
    "held_reason": null,
    "source": "linkedin-queue/2027-02-09.json",
+   "interactions": null
+  },
+  {
+   "platform": "linkedin",
+   "date": "2027-02-10",
+   "weekday": "Wednesday",
+   "topic": "CALM: training records for practice managers",
+   "hook": "When the accreditor asks how your reception staff are trained for difficult calls, what do you show them?",
+   "format": "single finding",
+   "kind": "Single finding",
+   "slot": "morning",
+   "status": "pending_review",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-02/2027-02-10-calm-accreditation.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2027-02-10.json",
+   "interactions": null
+  },
+  {
+   "platform": "linkedin",
+   "date": "2027-02-12",
+   "weekday": "Friday",
+   "topic": "CALM: the closing line",
+   "hook": "The last line of CALM is the one we hope staff remember on a bad day:",
+   "format": "single finding",
+   "kind": "Single finding",
+   "slot": "morning",
+   "status": "pending_review",
+   "posted_at": null,
+   "url": null,
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/linkedin/2027-02/2027-02-12-calm-last-line.png",
+   "held_reason": null,
+   "source": "linkedin-queue/2027-02-12.json",
    "interactions": null
   },
   {
