@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:23:38Z",
+ "generated": "2026-12-09T23:45:15Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -2982,9 +2982,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/companions/2026-12-10-grief-short.thumb.jpg",
    "source": "instagram-queue/2026-12-10.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-10T10:45:14+11:00",
+   "url": "https://www.instagram.com/reel/DgvyeNdtxc2/",
    "held_reason": null,
    "interactions": null
   },
