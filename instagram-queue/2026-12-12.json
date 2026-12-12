@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "platform": "instagram",
   "account": "@equal_psychology",
-  "status": "approved",
+  "status": "posted",
   "format": "single",
   "goal": "share",
   "topic": "Grief at Christmas (single)",
@@ -14,5 +14,14 @@
   "cover": "teal",
   "redesigned": [
     "2026-10-22: rebuilt to the 3 Nov / 11 Nov standard (pill, larger type, centred, yellow call-out) and the colour rotation; wording unchanged."
-  ]
+  ],
+  "posted_at": "2026-12-12T12:57:24+11:00",
+  "posted_url": "https://www.instagram.com/p/Dg1LOwUjHBY/",
+  "posted_via": "meta",
+  "facebook": {
+    "status": "posted",
+    "posted_at": "2026-12-12T12:57:29+11:00",
+    "id_or_url": "117619581441312_122338849112026884",
+    "via": "meta"
+  }
 }
