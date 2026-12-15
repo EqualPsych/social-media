@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:29:09Z",
+ "generated": "2026-12-15T21:28:43Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3123,12 +3123,12 @@
    "format": "Google post",
    "kind": "Google post",
    "slot": "morning",
-   "status": "approved",
+   "status": "held",
    "locations": {},
    "url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/gbp/2026-12/2026-12-16-making-room-for-grief.png",
    "blog_url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
-   "held_reason": null,
+   "held_reason": "2026-12-16 morning run: blog_url could not be confirmed live. Direct fetch of the post was blocked (permission request timed out; shell network blocks the site), and the blog index (cached copy retrieved 2026-12-13) does not list 'making-room-for-grief-at-christmas'. Not posted to either location. Re-set status to 'approved' once the blog is live to post.",
    "source": "gbp-queue/2026-12-16.json",
    "interactions": null
   },
