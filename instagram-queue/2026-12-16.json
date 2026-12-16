@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "platform": "instagram",
   "account": "@equal_psychology",
-  "status": "approved",
+  "status": "posted",
   "format": "carousel",
   "goal": "save",
   "topic": "Making room for grief at Christmas (carousel)",
@@ -21,5 +21,14 @@
   "cover": "midnight",
   "redesigned": [
     "2026-10-22: rebuilt to the 3 Nov / 11 Nov standard (pill, larger type, centred, yellow call-out) and the colour rotation; wording unchanged."
-  ]
+  ],
+  "posted_at": "2026-12-16T14:59:06+11:00",
+  "posted_url": "https://www.instagram.com/p/Dg_sVlHFwdh/",
+  "posted_via": "meta",
+  "facebook": {
+    "status": "posted",
+    "posted_at": "2026-12-16T14:59:24+11:00",
+    "id_or_url": "117619581441312_122339400236026884",
+    "via": "meta"
+  }
 }
