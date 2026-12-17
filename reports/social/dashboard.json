@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:59:26Z",
+ "generated": "2026-12-17T19:37:12Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3045,24 +3045,6 @@
    "interactions": null
   },
   {
-   "platform": "gbp",
-   "date": "2026-12-12",
-   "weekday": "Saturday",
-   "topic": "GriefAtChristmas",
-   "hook": "A hard first Christmas after a loss is often part of typical grief. A study of older widowed adults found distress was higher around a late partner's birthday…",
-   "format": "Google post",
-   "kind": "Google post",
-   "slot": "morning",
-   "status": "held",
-   "locations": {},
-   "url": "https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief",
-   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/gbp/2026-12/2026-12-08-grief-at-christmas.png",
-   "blog_url": "https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief",
-   "held_reason": "2026-12-08T08:28:00+11:00: blog check could not be completed. Fetching https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief failed (the web-fetch permission request timed out in the unattended run, and direct access was blocked by the network proxy), so the blog could not be confirmed live. Not posted to either location.",
-   "source": "gbp-queue/2026-12-12.json",
-   "interactions": null
-  },
-  {
    "date": "2026-12-16",
    "weekday": "Wednesday",
    "topic": "Making room for grief at Christmas (carousel)",
@@ -3156,6 +3138,24 @@
    "posted_at": null,
    "url": null,
    "held_reason": null,
+   "interactions": null
+  },
+  {
+   "platform": "gbp",
+   "date": "2026-12-18",
+   "weekday": "Friday",
+   "topic": "GriefAtChristmas",
+   "hook": "A hard first Christmas after a loss is often part of typical grief. A study of older widowed adults found distress was higher around a late partner's birthday…",
+   "format": "Google post",
+   "kind": "Google post",
+   "slot": "morning",
+   "status": "held",
+   "locations": {},
+   "url": "https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief",
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/gbp/2026-12/2026-12-08-grief-at-christmas.png",
+   "blog_url": "https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief",
+   "held_reason": "2026-12-08T08:28:00+11:00: blog check could not be completed. Fetching https://equalpsychology.com.au/blog/grief-at-christmas-prolonged-grief failed (the web-fetch permission request timed out in the unattended run, and direct access was blocked by the network proxy), so the blog could not be confirmed live. Not posted to either location.",
+   "source": "gbp-queue/2026-12-18.json",
    "interactions": null
   },
   {
