@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-18",
   "platform": "google_business_profile",
   "status": "held",
   "topic": "GriefAtChristmas",
@@ -16,6 +16,10 @@
   "rescheduled": [
     {
       "from": "2026-12-08",
+      "reason": "Moved from the admin page"
+    },
+    {
+      "from": "2026-12-12",
       "reason": "Moved from the admin page"
     }
   ]
