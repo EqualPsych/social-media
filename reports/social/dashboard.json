@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:37:12Z",
+ "generated": "2026-12-18T00:46:11Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3097,24 +3097,6 @@
    "interactions": null
   },
   {
-   "platform": "gbp",
-   "date": "2026-12-16",
-   "weekday": "Wednesday",
-   "topic": "MakingRoomForGrief",
-   "hook": "Grief does not take the holidays off. The season is built from shared rituals, so the absence of someone we love can feel sharpest now. There is no right way t…",
-   "format": "Google post",
-   "kind": "Google post",
-   "slot": "morning",
-   "status": "held",
-   "locations": {},
-   "url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
-   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/gbp/2026-12/2026-12-16-making-room-for-grief.png",
-   "blog_url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
-   "held_reason": "2026-12-16 morning run: blog_url could not be confirmed live. Direct fetch of the post was blocked (permission request timed out; shell network blocks the site), and the blog index (cached copy retrieved 2026-12-13) does not list 'making-room-for-grief-at-christmas'. Not posted to either location. Re-set status to 'approved' once the blog is live to post.",
-   "source": "gbp-queue/2026-12-16.json",
-   "interactions": null
-  },
-  {
    "date": "2026-12-18",
    "weekday": "Friday",
    "topic": "Making room for grief at Christmas (companion Reel, off grid, video experiment)",
@@ -3134,9 +3116,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/experiments/2026-12-18-grief-video.thumb.jpg",
    "source": "instagram-queue/2026-12-18.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-18T11:46:09+11:00",
+   "url": "https://www.instagram.com/reel/DhEfzG2BNlj/",
    "held_reason": null,
    "interactions": null
   },
@@ -3260,6 +3242,24 @@
    "posted_at": null,
    "url": null,
    "held_reason": null,
+   "interactions": null
+  },
+  {
+   "platform": "gbp",
+   "date": "2026-12-21",
+   "weekday": "Monday",
+   "topic": "MakingRoomForGrief",
+   "hook": "Grief does not take the holidays off. The season is built from shared rituals, so the absence of someone we love can feel sharpest now. There is no right way t…",
+   "format": "Google post",
+   "kind": "Google post",
+   "slot": "morning",
+   "status": "held",
+   "locations": {},
+   "url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
+   "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/gbp/2026-12/2026-12-16-making-room-for-grief.png",
+   "blog_url": "https://equalpsychology.com.au/blog/making-room-for-grief-at-christmas",
+   "held_reason": "2026-12-16 morning run: blog_url could not be confirmed live. Direct fetch of the post was blocked (permission request timed out; shell network blocks the site), and the blog index (cached copy retrieved 2026-12-13) does not list 'making-room-for-grief-at-christmas'. Not posted to either location. Re-set status to 'approved' once the blog is live to post.",
+   "source": "gbp-queue/2026-12-21.json",
    "interactions": null
   },
   {
