@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:22:05Z",
+ "generated": "2026-12-23T01:28:29Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3287,9 +3287,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-20-making-room-for-grief-single/post.png",
    "source": "instagram-queue/2026-12-23.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-23T12:28:23+11:00",
+   "url": "https://www.instagram.com/p/DhRcpalDoki/",
    "held_reason": null,
    "interactions": null
   },
@@ -3313,9 +3313,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/2026-12/2026-12-20-making-room-for-grief-single/post.png",
    "source": "instagram-queue/2026-12-23.json",
    "platform": "facebook",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-23T12:28:27+11:00",
+   "url": "https://www.facebook.com/117619581441312_122340422204026884",
    "held_reason": null,
    "interactions": null
   },
