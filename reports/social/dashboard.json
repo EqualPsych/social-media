@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:28:29Z",
+ "generated": "2026-12-24T01:33:09Z",
  "note": "Built by scripts/build_dashboard.py from the queues and reports/social. Read by equalpsychology.com.au/admin/social.",
  "followers": [
   {
@@ -3339,9 +3339,9 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-21-cyclic-sighing-breathe.thumb.jpg",
    "source": "instagram-queue/2026-12-24.json",
    "platform": "instagram",
-   "status": "approved",
-   "posted_at": null,
-   "url": null,
+   "status": "posted",
+   "posted_at": "2026-12-24T12:33:02+11:00",
+   "url": "https://www.instagram.com/reel/DhUB7q-SXIs/",
    "held_reason": null,
    "interactions": null
   },
@@ -3365,8 +3365,8 @@
    "thumb": "https://raw.githubusercontent.com/EqualPsych/social-media/main/instagram/reels/2026-12-21-cyclic-sighing-breathe.thumb.jpg",
    "source": "instagram-queue/2026-12-24.json",
    "platform": "facebook",
-   "status": "approved",
-   "posted_at": null,
+   "status": "posted",
+   "posted_at": "2026-12-24T12:33:07+11:00",
    "url": null,
    "held_reason": null,
    "interactions": null
